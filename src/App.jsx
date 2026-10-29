@@ -1,14 +1,12 @@
 import Greet from "./components/Greet";
 import Add from "./components/Add";
 
-import JSXExpressions from "./components/JSXExpressions";
-import ProductInfo from "./components/ProductInfo";
+import UserList from "./components/UserList";
 
 const App = () => {
   return (
     <div>
-      <JSXExpressions />
-      <ProductInfo />
+      <UserList />
     </div>
   );
 };

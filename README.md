@@ -30,6 +30,11 @@ Why JSX:
   or any other `Javascript Expression`.
 - E.g. `{new Date().getFullYear()}` or `{2 + 2}`
 
+### Lists
+
+- JavaScript's `map()` is used.
+-
+
 ### Snippets
 
 TIP: `rafce` - Generates a React Component Template
