@@ -1,16 +1,12 @@
 import Greet from "./components/Greet";
 import Add from "./components/Add";
 
-import Header from "./components/Header";
-import MainContent from "./components/MainContent";
-import Footer from "./components/Footer";
+import JSXRules from "./components/JSXRules";
 
 const App = () => {
   return (
     <div>
-      <Header />
-      <MainContent />
-      <Footer />
+      <JSXRules />
     </div>
   );
 };
