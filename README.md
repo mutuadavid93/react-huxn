@@ -24,6 +24,12 @@ Why JSX:
 - Default HTML `class` attribute is swapped for `className`.
 - Use `htmlFor` attribute Vs the native `for` attribute in label elements.
 
+#### JSX Expressions
+
+- Written inside curly braces. An expression can be any React variable or prop,
+  or any other `Javascript Expression`.
+- E.g. `{new Date().getFullYear()}` or `{2 + 2}`
+
 ### Snippets
 
 TIP: `rafce` - Generates a React Component Template

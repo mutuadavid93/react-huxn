@@ -1,7 +1,7 @@
 const Footer = () => {
   return (
     <footer>
-      <p>&copy; 2026 My Website</p>
+      <p>&copy; {new Date().getFullYear()} My Website</p>
     </footer>
   );
 };
