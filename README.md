@@ -33,8 +33,23 @@ Why JSX:
 ### Lists
 
 - JavaScript's `map()` is used.
--
+- A unique `key` attribute is required on the parent element e.g.`ul`
+
+HINT: Unlike in backend languages e.g. PHP, the parent is inside the map() body.
+
+### Props
+
+- HTML element's attributes. Used to pass value(s) from parent component
+  to the child component.
+
+- Both attribute's property and value can be anything. i.e. No reserved keywords.
 
 ### Snippets
 
 TIP: `rafce` - Generates a React Component Template
+
+### Conditional Rendering
+
+- To dynamically show or hide content or components.
+
+- NOTE: Ternary can also be used to contionally render components.
