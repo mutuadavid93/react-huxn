@@ -53,3 +53,8 @@ TIP: `rafce` - Generates a React Component Template
 - To dynamically show or hide content or components.
 
 - NOTE: Ternary can also be used to contionally render components.
+
+### Styling
+
+FACT: When CSS Rules are defined as an object and referenced in JSX, we don't
+use `double curly braces`. Because it exists in the object.

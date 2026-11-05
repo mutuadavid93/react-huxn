@@ -1,28 +1,10 @@
-import Weather from "./components/Weather";
-import UserStatus from "./components/UserStatus";
-import Greeting from "./components/Greeting";
+import InlineStyleCSS from "./components/InlineStyleCSS";
 
 const App = () => {
   return (
-    <div>
-      {/* Pass props to child component(s) on parent component */}
-      {/* <User
-        name="Kaithangio"
-        age={22}
-        isMarried={false}
-        hobbies={[
-          "Going Home After School",
-          "Treating people as furniture",
-          "Avoiding The Herd"
-        ]}
-      /> */}
-
-      {/* <Weather temperature={10} /> */}
-
-      {/* <UserStatus loggedIn={false} /> */}
-
-      <Greeting timeOfDay="morning" />
-    </div>
+    <section>
+      <InlineStyleCSS />
+    </section>
   );
 };
 
