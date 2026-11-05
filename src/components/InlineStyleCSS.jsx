@@ -1,3 +1,5 @@
+import { FaCartPlus } from "react-icons/fa";
+
 const InlineStyleCSS = () => {
   // CSS Rules as JavaScript object
   const styles = {
@@ -9,7 +11,9 @@ const InlineStyleCSS = () => {
 
   return (
     <section>
-      <h1 style={styles}>Inline Style</h1>
+      <h1 style={styles}>
+        Inline Style <FaCartPlus />
+      </h1>
     </section>
   );
 };

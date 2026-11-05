@@ -1,10 +1,14 @@
-import InlineStyleCSS from "./components/InlineStyleCSS";
+import ProfileCard from "./components/ProfileCard";
+import StyledCard from "./components/StyledCard";
+import IconComponent from "./components/IconComponent";
 
 const App = () => {
   return (
-    <section>
-      <InlineStyleCSS />
-    </section>
+    <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+      <StyledCard />
+      <ProfileCard />
+      <IconComponent />
+    </div>
   );
 };
 
