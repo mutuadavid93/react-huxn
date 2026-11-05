@@ -1,16 +1,12 @@
-import Greet from "./components/Greet";
-import Add from "./components/Add";
-import Password from "./components/Password";
-
-import UserList from "./components/UserList";
-import Person from "./components/Person";
-import Product from "./components/Product";
+import Weather from "./components/Weather";
+import UserStatus from "./components/UserStatus";
+import Greeting from "./components/Greeting";
 
 const App = () => {
   return (
     <div>
       {/* Pass props to child component(s) on parent component */}
-      <User
+      {/* <User
         name="Kaithangio"
         age={22}
         isMarried={false}
@@ -19,12 +15,13 @@ const App = () => {
           "Treating people as furniture",
           "Avoiding The Herd"
         ]}
-      />
+      /> */}
 
-      <Person name="Kaithangio" age={32} />
-      <Product name="Basmati Rice" price={250} />
+      {/* <Weather temperature={10} /> */}
 
-      <Password isValid={true} />
+      {/* <UserStatus loggedIn={false} /> */}
+
+      <Greeting timeOfDay="morning" />
     </div>
   );
 };
