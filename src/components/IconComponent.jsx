@@ -10,7 +10,7 @@ const IconComponent = () => {
       }}
     >
       <h1>Cheers!</h1>
-      <FaBeer style={{ color: "gold", fontSize: "30px" }} />
+      <FaBeer size={30} style={{ color: "gold" }} />
     </div>
   );
 };
