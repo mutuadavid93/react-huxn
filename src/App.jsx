@@ -4,11 +4,21 @@ import IconComponent from "./components/IconComponent";
 
 const App = () => {
   return (
-    <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-      <StyledCard />
-      <ProfileCard />
-      <IconComponent />
-    </div>
+    <>
+      <Button />
+      <div
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          gap: "10px",
+          marginTop: "10px"
+        }}
+      >
+        <StyledCard />
+        <ProfileCard />
+        <IconComponent />
+      </div>
+    </>
   );
 };
 
@@ -22,6 +32,14 @@ const User = ({ name, age, isMarried, hobbies }) => {
       <h3>Hobbies: {hobbies}</h3>
     </>
   );
+};
+
+const Button = () => {
+  const handleClick = () => {
+    console.log("Button clicked!");
+  };
+
+  return <button onClick={handleClick}>Click Me</button>;
 };
 
 // Export to be used in other places in the project
