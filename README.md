@@ -58,3 +58,26 @@ TIP: `rafce` - Generates a React Component Template
 
 FACT: When CSS Rules are defined as an object and referenced in JSX, we don't
 use `double curly braces`. Because it exists in the object.
+
+### State
+
+- Definition: An object to store and manage data that changes over time. It
+  affects how a component renders.
+
+- `useState()` is used.
+
+- If the state was updated without using the `setStateVariableName`, it
+  won't change on the UI.
+
+- TIP: Updating state by `setting` a new value, causes component re-rendering.
+  But updating state directly won't re-render. And is discouraged.
+
+### Hooks
+
+- Definition: `function` react components that can be used 100% inplace of the
+  older `class` components.
+
+-
+
+P.S: Start with `Bare HTML Markup` in any React component's logic's arrange
+phase. Then refactor into components later.
