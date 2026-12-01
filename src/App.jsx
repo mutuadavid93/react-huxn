@@ -3,6 +3,7 @@ import StyledCard from "./components/StyledCard";
 import IconComponent from "./components/IconComponent";
 import ArrayState from "./components/ArrayState";
 import SimpleState from "./components/SimpleState";
+import ObjectState from "./components/ObjectState";
 
 const App = () => {
   return (
@@ -15,6 +16,7 @@ const App = () => {
           marginTop: "10px"
         }}
       >
+        <ObjectState />
         <SimpleState />
         <ArrayState />
 
