@@ -77,7 +77,9 @@ use `double curly braces`. Because it exists in the object.
 - Definition: `function` react components that can be used 100% inplace of the
   older `class` components.
 
--
+- State is passed down the component tree using the `props` system. Similarly,
+  the `state updating functions`. e.g. `onClickHandler` defined on the
+  parent component.
 
 P.S: Start with `Bare HTML Markup` in any React component's logic's arrange
 phase. Then refactor into components later.
