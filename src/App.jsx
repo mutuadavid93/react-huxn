@@ -1,9 +1,11 @@
 import ProfileCard from "./components/ProfileCard";
 import StyledCard from "./components/StyledCard";
+import LocalStorageState from "./components/LocalStorageState";
 import IconComponent from "./components/IconComponent";
 import ArrayState from "./components/ArrayState";
 import SimpleState from "./components/SimpleState";
 import ObjectState from "./components/ObjectState";
+import InitialFunctionState from "./components/InitialFunctionState";
 
 const App = () => {
   return (
@@ -16,6 +18,8 @@ const App = () => {
           marginTop: "10px"
         }}
       >
+        <LocalStorageState />
+        <InitialFunctionState />
         <ObjectState />
         <SimpleState />
         <ArrayState />
