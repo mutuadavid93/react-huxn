@@ -1,4 +1,5 @@
 import ProfileCard from "./components/ProfileCard";
+import TodoList from "./components/TodoList";
 import StyledCard from "./components/StyledCard";
 import LocalStorageState from "./components/LocalStorageState";
 import IconComponent from "./components/IconComponent";
@@ -6,10 +7,14 @@ import ArrayState from "./components/ArrayState";
 import SimpleState from "./components/SimpleState";
 import ObjectState from "./components/ObjectState";
 import InitialFunctionState from "./components/InitialFunctionState";
+import Counter from "./components/Counter";
 
 const App = () => {
   return (
     <>
+      <Counter />
+      <TodoList />
+
       <div
         style={{
           display: "flex",
