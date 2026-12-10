@@ -1,4 +1,5 @@
 import ProfileCard from "./components/ProfileCard";
+import CopyInput from "./components/CopyInput";
 import Profile from "./components/Profile";
 import TodoList from "./components/TodoList";
 import StyledCard from "./components/StyledCard";
@@ -14,6 +15,8 @@ import ShoppingList from "./components/ShoppingList";
 const App = () => {
   return (
     <>
+      <CopyInput />
+
       <div
         style={{
           display: "flex",

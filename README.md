@@ -83,3 +83,16 @@ use `double curly braces`. Because it exists in the object.
 
 P.S: Start with `Bare HTML Markup` in any React component's logic's arrange
 phase. Then refactor into components later.
+
+## Portal
+
+- A react feature that allows a `Child Component` to be rendered outside
+  the hierarchy of the parent component.
+
+- Used when creating;
+  1. Modals
+  2. Tooltips
+  3. Dropdown Menus and Megamenus
+  4. Toast Messages e.g. 'Copied to clipboard' message.
+
+- NOTE: `createPortal` is from `react-dom` and not from `react` library.
