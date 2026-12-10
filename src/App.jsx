@@ -11,10 +11,12 @@ import ObjectState from "./components/ObjectState";
 import InitialFunctionState from "./components/InitialFunctionState";
 import Counter from "./components/Counter";
 import ShoppingList from "./components/ShoppingList";
+import Switcher from "./components/Switcher";
 
 const App = () => {
   return (
     <>
+      <Switcher />
       <CopyInput />
 
       <div
