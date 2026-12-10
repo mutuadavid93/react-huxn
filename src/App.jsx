@@ -12,10 +12,13 @@ import InitialFunctionState from "./components/InitialFunctionState";
 import Counter from "./components/Counter";
 import ShoppingList from "./components/ShoppingList";
 import Switcher from "./components/Switcher";
+import DemoUseEffectHook from "./components/DemoUseEffectHook";
 
 const App = () => {
   return (
     <>
+      <DemoUseEffectHook />
+
       <Switcher />
       <CopyInput />
 

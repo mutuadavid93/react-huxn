@@ -96,3 +96,22 @@ phase. Then refactor into components later.
   4. Toast Messages e.g. 'Copied to clipboard' message.
 
 - NOTE: `createPortal` is from `react-dom` and not from `react` library.
+
+## useEffect
+
+- Allows performing `side effects` in React component.
+
+- E.g. Console logs, Fetching data, Directly updating the DOM.
+
+- Precautions when using `useEffect` Hook;
+  - Without an empty array as the second argument, useEffect will execute on
+    each component re-render.
+
+  - A conditional statement can't be wrapped around a useEffect Hook. Instead,
+    it must be within the useEffect function's body.
+
+  - Passing an empty array, makes the useEffect fire only during `initial render`
+    of the component. Any change to the state won't invoke useEffect.
+
+  - If `state` is provided as the array's item, useEffect will execute whenever
+    that state changes.
